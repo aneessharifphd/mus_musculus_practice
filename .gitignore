@@ -1,0 +1,14 @@
+# Genome data (downloadable, huge)
+*.fa.gz
+*.gtf.gz
+
+# Checksums
+CHECKSUMS*
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Compressed archives
+*.tar.gz
+*.zip
